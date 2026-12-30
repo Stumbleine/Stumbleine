@@ -1,0 +1,1 @@
+Node 24. npm ci y npm run refresh actualizan todo. En profile.json usa "projects": [] para los tres repositorios con lenguaje mas recientes por push, sin forks ni archivados. Usa "projects": ["lexa","Echo-Era"] para fijar proyectos en orden. npm run build regenera las secciones sin red. El banner requiere refresh.
